@@ -166,3 +166,6 @@ button.bell{background:#fff}
 @media (max-width:960px){.sbtoggle{display:none}}
 .sbtip{position:fixed;z-index:90;transform:translateY(-50%);background:hsl(var(--foreground));color:#fff;font-size:12px;font-weight:500;padding:5px 8px;border-radius:6px;white-space:nowrap;pointer-events:none;box-shadow:0 4px 12px rgb(0 0 0/.15)}
 .sbtip[hidden]{display:none}
+
+/* hidden until needed (sign-in error, register / forgot password steps) */
+.hide{display:none!important}
